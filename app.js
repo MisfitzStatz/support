@@ -34,12 +34,17 @@ function markdown(source){
  for(let i=0;i<lines.length;i++){
   const line=lines[i],trim=line.trim();let m;
   if(!trim){flush();closeList();continue}
-  if((m=trim.match(/^(NOTE|DANGER):\s*(.*)$/i))){
-   flush();closeList();const kind=m[1].toLowerCase()==="note"?"note":"danger",body=[];
+  if((m=trim.match(/^(NOTE|WARNING|DANGER):\s*(.*)$/i))){
+   flush();closeList();const kind=m[1].toLowerCase(),body=[];
    if(m[2])body.push(m[2]);
-   while(i+1<lines.length&&!/^(#{1,3}\s+|NOTE:|DANGER:|[-*]\s+|\d+\.\s+|\[https?:)/i.test(lines[i+1].trim()))body.push(lines[++i]);
-   const title=kind==="note"?"NOTE":"DANGER";
-   html+='<aside class="md-callout '+kind+'"><div class="md-callout-title">'+title+(body.length&&m[2]?" "+inline(body.shift()):"")+'</div>'+(body.length?'<div class="md-callout-body">'+body.map(line=>line.trim()?'<p>'+inline(line)+'</p>':"").join("")+'</div>':"")+'</aside>';
+   while(i+1<lines.length&&!/^(#{1,3}\s+|NOTE:|WARNING:|DANGER:|[-*]\s+|\d+\.\s+|\[https?:)/i.test(lines[i+1].trim()))body.push(lines[++i]);
+   const title=kind.toUpperCase();
+   const icon=kind==="note"
+    ? '<svg class="md-callout-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>'
+    : kind==="warning"
+     ? '<svg class="md-callout-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg>'
+     : '<svg class="md-callout-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5 5 14 14"/></svg>';
+   html+='<aside class="md-callout '+kind+'"><div class="md-callout-title">'+icon+'<span>'+title+(body.length&&m[2]?" "+inline(body.shift()):"")+'</span></div>'+(body.length?'<div class="md-callout-body">'+body.map(line=>line.trim()?'<p>'+inline(line)+'</p>':"").join("")+'</div>':"")+'</aside>';
    continue;
   }
   if((m=trim.match(/^(#{1,3})\s+(.+)$/))){flush();closeList();const level=m[1].length;html+='<h'+level+'>'+inline(m[2])+'</h'+level+'>';continue}
