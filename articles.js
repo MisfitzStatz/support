@@ -9,7 +9,7 @@ window.SUPPORT_CATEGORIES = [
 ];
 window.SUPPORT_ARTICLES = {
 download:{
-"01":{title:{en:"Download is unavailable",de:"Download nicht verfügbar"},description:{en:"What to check when the download cannot be opened or reached.",de:"Was zu prüfen ist, wenn der Download nicht erreichbar ist."},keywords:"download link unavailable broken"},
+"01":{title:{en:"App availability and download",de:"App-Verfügbarkeit und Download"},description:{en:"Where to download MISFITZ and which stores support it.",de:"Wo du MISFITZ herunterladen kannst und welche Stores unterstützt werden."},keywords:"download app store google play availability"},
 "02":{title:{en:"Not available in my country",de:"Nicht im eigenen Land verfügbar"},description:{en:"Understand regional availability restrictions.",de:"Regionale Verfügbarkeitsbeschränkungen verstehen."},keywords:"country region availability"},
 
 "04":{title:{en:"Update is not available",de:"Update nicht verfügbar"},description:{en:"What to do when a new update does not appear.",de:"Was zu tun ist, wenn ein Update nicht angezeigt wird."},keywords:"update version store"},
