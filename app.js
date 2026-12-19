@@ -8,6 +8,8 @@ es:{back:"← Soporte",search:"Buscar en soporte...",empty:"No se encontraron ar
 fr:{back:"← Assistance",search:"Rechercher...",empty:"Aucun article trouvé.",notFound:"Article introuvable.",loading:"Chargement de l’article...",missing:"Cet article n’est pas encore disponible.",home:"Assistance Misfitz"},
 ru:{back:"← Поддержка",search:"Поиск...",empty:"Статьи не найдены.",notFound:"Статья не найдена.",loading:"Загрузка статьи...",missing:"Эта статья пока недоступна.",home:"Поддержка Misfitz"}
 };
+const routeParam=new URLSearchParams(location.search).get("route");
+if(routeParam){history.replaceState(null,"",routeParam+location.hash)}
 const parts=location.pathname.replace(/\/$/,"").split("/").filter(Boolean);
 let lang="en";
 const $=s=>document.querySelector(s);
