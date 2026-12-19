@@ -15,4 +15,4 @@ MISFITZ is also available through Google Play for compatible Android devices and
 
 NOTE: Availability
 
-MISFITZ is not available in every country. For more information, see (Unsupported countries)[/download/02].
+MISFITZ is not available in every country. For more information, see (Unsupported countries)[https://support.misfitzstatz.com/download/02].
