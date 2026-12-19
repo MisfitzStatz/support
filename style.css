@@ -775,3 +775,64 @@ main {
 .article-content code{font-family:Consolas,monospace}
 .language-fallback{font-size:.85rem;color:var(--muted);font-style:italic}
 @media(max-width:700px){.md-callout{padding:14px 15px}.article-content h2{margin-top:30px}}
+
+
+/* Softer Discord-like light theme */
+:root {
+    --bg: #f2f3f5;
+    --surface: #ffffff;
+    --surface-hover: #e8e9ed;
+    --text: #232428;
+    --muted: #555860;
+    --border: #d7d9df;
+}
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --bg: #101010;
+        --surface: #181818;
+        --surface-hover: #222222;
+        --text: #f5f5f5;
+        --muted: #a0a0a0;
+        --border: #2d2d2d;
+    }
+}
+:root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f2f3f5;
+    --surface: #ffffff;
+    --surface-hover: #e8e9ed;
+    --text: #232428;
+    --muted: #555860;
+    --border: #d7d9df;
+}
+/* Callout icons stay inline with the bold heading */
+.md-callout-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 24px;
+}
+.md-callout-title::before {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 21px;
+    width: 21px;
+    height: 21px;
+    font-size: 19px;
+    line-height: 1;
+    font-weight: 900;
+}
+.md-callout.note .md-callout-title::before {
+    content: "ⓘ";
+}
+.md-callout.danger .md-callout-title::before {
+    content: "🛑";
+    font-size: 18px;
+}
+.md-callout.warning .md-callout-title::before {
+    content: "⚠";
+}
+@media (max-width: 700px) {
+    .md-callout-title { gap: 8px; }
+}
