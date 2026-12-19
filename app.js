@@ -35,9 +35,9 @@ function markdown(source){
   if((m=trim.match(/^(NOTE|DANGER):\s*(.*)$/i))){
    flush();closeList();const kind=m[1].toLowerCase()==="note"?"note":"danger",body=[];
    if(m[2])body.push(m[2]);
-   while(i+1<lines.length&&lines[i+1].trim()!==""){body.push(lines[++i])}
+   while(i+1<lines.length&&!/^(#{1,3}\s+|NOTE:|DANGER:|[-*]\s+|\d+\.\s+|\[https?:)/i.test(lines[i+1].trim()))body.push(lines[++i]);
    const title=kind==="note"?"NOTE":"DANGER";
-   html+='<aside class="md-callout '+kind+'"><div class="md-callout-title">'+title+(body.length&&m[2]?" "+inline(body.shift()):"")+'</div>'+(body.length?'<div class="md-callout-body">'+body.map(inline).join("<br>")+'</div>':"")+'</aside>';
+   html+='<aside class="md-callout '+kind+'"><div class="md-callout-title">'+title+(body.length&&m[2]?" "+inline(body.shift()):"")+'</div>'+(body.length?'<div class="md-callout-body">'+body.map(line=>line.trim()?'<p>'+inline(line)+'</p>':"").join("")+'</div>':"")+'</aside>';
    continue;
   }
   if((m=trim.match(/^(#{1,3})\s+(.+)$/))){flush();closeList();const level=m[1].length;html+='<h'+level+'>'+inline(m[2])+'</h'+level+'>';continue}
