@@ -78,7 +78,7 @@
           <div class="footer-inner">
             <div class="footer-note">${t.disclaimer}</div>
             <nav class="footer-nav" aria-label="Footer navigation">
-              <a href="mailto:supportpage@misfitzstatz.com">supportpage@misfitzstatz.com</a>
+              <a href="mailto:contact@misfitzstatz.com">contact@misfitzstatz.com</a>
               <a href="/legal/#${lang}">${t.legal}</a>
               <a href="https://misfitzstatz.com/" target="_blank" rel="noopener noreferrer">Misfitz Statz</a>
             </nav>
