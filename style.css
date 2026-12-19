@@ -886,3 +886,39 @@ main {
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.2 2.8h9.6l4.4 4.4v9.6l-4.4 4.4H7.2l-4.4-4.4V7.2l4.4-4.4Z'/%3E%3Cpath d='M12 7.5v5.5'/%3E%3Cpath d='M12 16.8h.01'/%3E%3C/svg%3E");
     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.2 2.8h9.6l4.4 4.4v9.6l-4.4 4.4H7.2l-4.4-4.4V7.2l4.4-4.4Z'/%3E%3Cpath d='M12 7.5v5.5'/%3E%3Cpath d='M12 16.8h.01'/%3E%3C/svg%3E");
 }
+
+
+/* Keep emphasized text inside callouts in the callout's own text color */
+.md-callout,
+.md-callout .md-callout-body,
+.md-callout .md-callout-body p,
+.md-callout .md-callout-body strong,
+.md-callout .md-callout-title strong {
+    color: inherit;
+}
+.md-callout .md-callout-body strong {
+    font-weight: 800;
+}
+
+/* White SVG mask artwork; the visible icon takes its color from the callout text.
+   This avoids a blue NOTE icon and keeps every icon monochrome. */
+.md-callout.note .md-callout-title::before,
+.md-callout.warning .md-callout-title::before,
+.md-callout.danger .md-callout-title::before {
+    background-color: currentColor;
+}
+.md-callout.note .md-callout-title::before {
+    color: inherit;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='white'/%3E%3Cpath d='M12 11v5M12 7.5h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='white'/%3E%3Cpath d='M12 11v5M12 7.5h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.md-callout.warning .md-callout-title::before {
+    color: inherit;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.3 3.9 2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z' fill='white'/%3E%3Cpath d='M12 9v4M12 17h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.3 3.9 2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z' fill='white'/%3E%3Cpath d='M12 9v4M12 17h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.md-callout.danger .md-callout-title::before {
+    color: inherit;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7.2 2.8h9.6l4.4 4.4v9.6l-4.4 4.4H7.2l-4.4-4.4V7.2l4.4-4.4Z' fill='white'/%3E%3Cpath d='M12 7.5v5.5M12 16.8h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7.2 2.8h9.6l4.4 4.4v9.6l-4.4 4.4H7.2l-4.4-4.4V7.2l4.4-4.4Z' fill='white'/%3E%3Cpath d='M12 7.5v5.5M12 16.8h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
