@@ -922,3 +922,17 @@ main {
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7.2 2.8h9.6l4.4 4.4v9.6l-4.4 4.4H7.2l-4.4-4.4V7.2l4.4-4.4Z' fill='white'/%3E%3Cpath d='M12 7.5v5.5M12 16.8h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7.2 2.8h9.6l4.4 4.4v9.6l-4.4 4.4H7.2l-4.4-4.4V7.2l4.4-4.4Z' fill='white'/%3E%3Cpath d='M12 7.5v5.5M12 16.8h.01' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
 }
+
+
+/* Lucide-style inline SVG pictograms based on the original support-page icons */
+.md-callout .md-callout-title { display:flex; align-items:center; gap:10px; }
+.md-callout .md-callout-icon {
+    display:block; flex:0 0 20px; width:20px; height:20px;
+    fill:none; stroke:currentColor; stroke-width:2;
+    stroke-linecap:round; stroke-linejoin:round;
+}
+.md-callout.note .md-callout-icon { color:#8f781b; }
+.md-callout.warning .md-callout-icon { color:#d6ad2c; }
+.md-callout.danger .md-callout-icon { color:#963c3c; }
+.md-callout .md-callout-title::before { content:none !important; display:none !important; }
+@media (max-width:700px) { .md-callout .md-callout-title { gap:8px; } }
