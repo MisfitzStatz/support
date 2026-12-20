@@ -13,6 +13,8 @@ Wir arbeiten an einer Möglichkeit, deinen Account direkt mit einer E-Mail-Adres
 - Du musst auf beiden Geräten mit demselben Discord-Account angemeldet sein.
 - Bei Verwendung eines Emulators muss Discord direkt im Emulator installiert sein.
 
+NOTE: Käufe werden dabei **NICHT** übertragen. Kontaktiere den Support für Unterstützung.
+
 ## Anleitung
 
 1. Verknüpfe deinen Apple- oder Google-Account mit dem MISFITZ-Account, dessen Spielerdaten du synchronisieren möchtest.
