@@ -12,11 +12,16 @@ download:{
 "01":{title:{en:"App availability and download",de:"App-Verfügbarkeit und Download"},description:{en:"Where to download MISFITZ and which stores support it.",de:"Wo du MISFITZ herunterladen kannst und welche Stores unterstützt werden."},keywords:"download app store google play availability"},
 "02":{title:{en:"Not available in my country",de:"Nicht im eigenen Land verfügbar"},description:{en:"Understand regional availability restrictions.",de:"Regionale Verfügbarkeitsbeschränkungen verstehen."},keywords:"country region availability"},
 
+"04":{title:{en:"Update is not available",de:"Update nicht verfügbar"},description:{en:"What to do when a new update does not appear.",de:"Was zu tun ist, wenn ein Update nicht angezeigt wird."},keywords:"update version store"},
 "07":{title:{en:"Device compatibility",de:"Gerätekompatibilität"},description:{en:"Check device and operating system compatibility.",de:"Geräte- und Betriebssystemkompatibilität prüfen."},keywords:"device compatibility ios android ram"},
+"06":{title:{en:"App does not start after installation",de:"App startet nach Installation nicht"},description:{en:"Basic checks when the app closes or fails to launch.",de:"Erste Prüfungen, wenn die App abstürzt oder nicht startet."},keywords:"start launch crash install"}},
 account:{
 "01":{title:{en:"Create an account",de:"Account erstellen"},description:{en:"Account creation and first-time setup.",de:"Account-Erstellung und Einrichtung."},keywords:"create register signup"},
 "02":{title:{en:"Cannot sign in",de:"Anmeldung nicht möglich"},description:{en:"Troubleshoot login problems.",de:"Anmeldeprobleme beheben."},keywords:"login sign in password"},
+"03":{title:{en:"Account not found",de:"Account nicht gefunden"},description:{en:"What to check when your account is not recognised.",de:"Was zu prüfen ist, wenn dein Account nicht erkannt wird."},keywords:"account missing not found"},
+"04":{title:{en:"Account verification",de:"Account-Verifizierung"},description:{en:"Verification messages and confirmation issues.",de:"Verifizierungsnachrichten und Bestätigungsprobleme."},keywords:"verify verification email"},
 "05":{title:{en:"Lost account access",de:"Account-Zugriff verloren"},description:{en:"Steps to take when you cannot access your account.",de:"Was du tun kannst, wenn du keinen Zugriff mehr hast."},keywords:"lost access recover"},
+"06":{title:{en:"Switch accounts",de:"Account wechseln"},description:{en:"Switch to another player account.",de:"Zu einem anderen Spieleraccount wechseln."},keywords:"switch change account"},
 "07":{title:{en:"Account linking",de:"Account-Verknüpfung"},description:{en:"Information about linking supported accounts.",de:"Informationen zur Verknüpfung unterstützter Accounts."},keywords:"link connect platform"},
 "08":{title:{en:"Account suspended",de:"Account gesperrt"},description:{en:"Understand account restrictions and the correct contact route.",de:"Account-Einschränkungen und zuständige Kontaktwege verstehen."},keywords:"banned suspended blocked"},
 "09":{title:{en:"Missing game progress",de:"Spielfortschritt fehlt"},description:{en:"Checks for progress that does not appear on your account.",de:"Prüfungen bei fehlendem Fortschritt im Account."},keywords:"progress save data"},
@@ -25,11 +30,16 @@ account:{
 moderation:{
 "01":{title:{en:"Community rules",de:"Community-Regeln"},description:{en:"Read the rules that apply to the community.",de:"Die geltenden Community-Regeln."},keywords:"rules guidelines"},
 "02":{title:{en:"Report a player",de:"Spieler melden"},description:{en:"When and where to report a player.",de:"Wann und wo ein Spieler gemeldet werden sollte."},keywords:"report player cheating"},
+"03":{title:{en:"Report misconduct",de:"Fehlverhalten melden"},description:{en:"Report harassment, abuse or other misconduct.",de:"Belästigung, Beleidigungen und anderes Fehlverhalten melden."},keywords:"harassment abuse misconduct"},
+"04":{title:{en:"Evidence for reports",de:"Beweise für Meldungen"},description:{en:"What information helps moderators review a report.",de:"Welche Informationen Moderatoren bei der Prüfung helfen."},keywords:"evidence screenshot video proof"},
 "05":{title:{en:"Moderation on Discord",de:"Moderation auf Discord"},description:{en:"Understand Discord moderation and where to ask questions.",de:"Discord-Moderation und zuständige Bereiche verstehen."},keywords:"discord timeout ban appeal"}},
 bugs:{
 "01":{title:{en:"Game crashes",de:"Spiel stürzt ab"},description:{en:"Basic troubleshooting for game crashes.",de:"Erste Schritte bei Spielabstürzen."},keywords:"crash closes freezes"},
 "02":{title:{en:"Black screen",de:"Schwarzer Bildschirm"},description:{en:"What to check when the game shows a black screen.",de:"Was bei einem schwarzen Bildschirm zu prüfen ist."},keywords:"black screen display"},
+"03":{title:{en:"Loading screen is stuck",de:"Ladebildschirm hängt"},description:{en:"Troubleshoot loading that never completes.",de:"Wenn der Ladevorgang nicht abgeschlossen wird."},keywords:"loading stuck freeze"},
+"04":{title:{en:"Connection problems",de:"Verbindungsprobleme"},description:{en:"Troubleshoot connection and disconnect issues.",de:"Verbindungsprobleme und Abbrüche beheben."},keywords:"connection network disconnect server"},
 "05":{title:{en:"High ping and lag",de:"Hoher Ping / Lag"},description:{en:"Understand latency and connection quality.",de:"Latenz und Verbindungsqualität verstehen."},keywords:"ping latency lag"},
+"06":{title:{en:"Performance problems",de:"Performance-Probleme"},description:{en:"Troubleshoot low frame rates and stuttering.",de:"Niedrige Bildraten und Ruckler beheben."},keywords:"fps performance stutter"},
 "07":{title:{en:"Audio problems",de:"Audio-Probleme"},description:{en:"Troubleshoot missing or distorted audio.",de:"Fehlenden oder fehlerhaften Ton beheben."},keywords:"sound audio volume"},
 "08":{title:{en:"Graphics issues",de:"Grafikfehler"},description:{en:"Common visual glitches and rendering problems.",de:"Darstellungsfehler und Grafikprobleme."},keywords:"graphics textures visual"},
 "09":{title:{en:"Control problems",de:"Steuerungsprobleme"},description:{en:"Troubleshoot controls and input.",de:"Steuerung und Eingaben prüfen."},keywords:"controls input touch"},
@@ -43,6 +53,9 @@ misfitzstatz:{"01":{title:{en:"What is MisfitzStatz?",de:"Was ist MisfitzStatz?"
 other:{
 "01":{title:{en:"What is Misfitz?",de:"Was ist Misfitz?"},description:{en:"A short introduction to Misfitz.",de:"Eine kurze Einführung in Misfitz."},keywords:"game introduction"},
 "02":{title:{en:"Gameplay mechanics",de:"Spielmechaniken"},description:{en:"General explanations of game mechanics.",de:"Allgemeine Erklärungen zu Spielmechaniken."},keywords:"gameplay mechanics how"},
+"03":{title:{en:"Known limitations",de:"Bekannte Einschränkungen"},description:{en:"Features or limitations players should know about.",de:"Bekannte Einschränkungen und nicht verfügbare Funktionen."},keywords:"limitations unavailable"},
+"04":{title:{en:"Feedback or bug?",de:"Feedback oder Bug?"},description:{en:"Choose the right place for feedback and bug reports.",de:"Den richtigen Bereich für Feedback und Bug-Reports finden."},keywords:"feedback suggestion bug report"},
 "05":{title:{en:"Support or report?",de:"Support oder Report?"},description:{en:"Understand which Discord route fits your issue.",de:"Den richtigen Discord-Meldeweg für dein Anliegen finden."},keywords:"support discord ticket report"},
+"06":{title:{en:"Screenshots and videos",de:"Screenshots und Videos"},description:{en:"Capture and share useful troubleshooting evidence.",de:"Hilfreiche Nachweise aufnehmen und teilen."},keywords:"screenshot screen recording video"},
 "07":{title:{en:"Frequently asked questions",de:"Häufige Fragen"},description:{en:"Answers to common general questions.",de:"Antworten auf häufige allgemeine Fragen."},keywords:"faq questions"}}
 };
