@@ -13,6 +13,8 @@ We are working on a way to link your account directly to an email address. Until
 - You must be signed in to the same Discord account on both devices.
 - If you are using an emulator, Discord must be installed directly inside the emulator.
 
+NOTE: Purchases are **NOT** transferred during this process. Contact support for assistance.
+
 ## Instructions
 
 1. Link your Apple or Google account to the MISFITZ account whose player data you want to sync.
